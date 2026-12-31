@@ -4,8 +4,6 @@
 #include <string.h>
 #include <sys/wait.h>
 
-//will do the pipe and redirection after
-
 int main() {
     char buff[1024];
 
